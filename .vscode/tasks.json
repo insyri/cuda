@@ -1,0 +1,56 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "cuda: build",
+      "type": "shell",
+      "command": "make build D=${relativeFileDirname}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "cuda: build (debug)",
+      "type": "shell",
+      "command": "make build D=${relativeFileDirname} MODE=debug",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "cuda: run",
+      "type": "shell",
+      "command": "make run D=${relativeFileDirname}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "cuda: memcheck",
+      "type": "shell",
+      "command": "make memcheck D=${relativeFileDirname}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "cuda: nsys",
+      "type": "shell",
+      "command": "make nsys D=${relativeFileDirname}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "cuda: ncu",
+      "type": "shell",
+      "command": "make ncu D=${relativeFileDirname}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "cuda: send reports to WSL",
+      "type": "shell",
+      "command": "make send D=${relativeFileDirname}",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

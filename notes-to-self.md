@@ -1,0 +1,1 @@
+- Switch to clangd+CMake when we have an actual project.
